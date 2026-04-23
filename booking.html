@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodily | Booking</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="booking-page">
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="nav-brand">Foodily</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="booking.html" class="active">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <section class="hero-section" id="booking-top">
+      <img src="logo.jpeg" alt="Foodily Logo" class="hero-logo" />
+      <h1 class="page-title">Book a Table</h1>
+      <div class="notice-bar">Reserve your table in a few simple steps.</div>
+    </section>
+
+    <nav class="section-nav" aria-label="Booking sections">
+      <a href="#booking-top">Top</a>
+      <a href="#booking-form-section">Reservation Form</a>
+    </nav>
+
+    <section class="form-section" id="booking-form-section">
+      <form id="booking-form">
+        <div class="form-group">
+          <label for="booking-name">Full Name</label>
+          <input type="text" id="booking-name" name="booking-name" placeholder="Enter your full name" />
+        </div>
+
+        <div class="form-group">
+          <label for="booking-email">Email Address</label>
+          <input type="email" id="booking-email" name="booking-email" placeholder="Enter your email" />
+        </div>
+
+        <div class="form-group">
+          <label for="booking-date">Booking Date</label>
+          <input type="date" id="booking-date" name="booking-date" />
+        </div>
+
+        <div class="form-group">
+          <label for="booking-time">Booking Time</label>
+          <input type="time" id="booking-time" name="booking-time" />
+        </div>
+
+        <div class="form-group">
+          <label for="booking-guests">Number of Guests</label>
+          <select id="booking-guests" name="booking-guests">
+            <option value="">Select guests</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+            <option value="6">6 Guests</option>
+            <option value="7">7 Guests</option>
+            <option value="8">8 Guests</option>
+          </select>
+        </div>
+
+        <button type="submit" class="submit-btn">Book Now</button>
+
+        <div id="booking-success" class="success-message"></div>
+        <div id="booking-error" class="error-message"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Foodily Restaurant</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
